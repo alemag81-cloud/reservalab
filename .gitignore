@@ -1,0 +1,24 @@
+﻿
+# Python e Django
+.venv/
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+
+# Next.js
+node_modules/
+.next/
+out/
+build/
+
+# Variaveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Arquivos temporarios
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
